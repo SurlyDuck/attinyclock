@@ -1,1 +1,1 @@
-My attiny2313 clock in construction.
+My attiny2313 clock
